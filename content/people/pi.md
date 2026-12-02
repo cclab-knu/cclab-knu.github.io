@@ -15,7 +15,7 @@ photo: images/hhwang05.png
 
 ## 경력
 
-- **2021.01. – 2022.12.** 강원대학교 교양교육원장
+- **2021.01. – 2022.12.** · 강원대학교 교양교육원장
 - **2007.03. – 현재** · 강원대학교 화학과 전임강사·조교수·부교수·교수
 - **2008.07. – 2008.08.** · Visiting Researcher, Northwestern University
 - **2003.09. – 2007.04.** · Postdoctoral Researcher, Northwestern University (Advisers: Prof. George C. Schatz and Prof. Mark A. Ratner)
