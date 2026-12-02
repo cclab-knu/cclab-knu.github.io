@@ -343,7 +343,6 @@ def page(path, title, active, body, extra_head="", script=""):
 </footer>
 <script>(function(){{var t=document.querySelector('.nav-toggle'),n=document.getElementById('nav');if(!t||!n)return;t.addEventListener('click',function(){{var o=n.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');}});n.addEventListener('click',function(e){{if(e.target.closest('a')){{n.classList.remove('open');t.setAttribute('aria-expanded','false');}}}});}})();</script>
 <script src="{root}assets/gate.js" defer></script>
-<script src="{root}assets/seasons.js" defer></script>
 <script src="{root}assets/highlight/highlight.min.js" defer></script>
 <script src="{root}assets/highlight/languages/fortran.min.js" defer></script>
 <script src="{root}assets/highlight/languages/matlab.min.js" defer></script>
