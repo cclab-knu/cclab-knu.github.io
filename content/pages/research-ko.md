@@ -6,6 +6,8 @@
 
 ![coarse-grained nanotube 삽입](/assets/images/cg_nanotube_insertion_small04.jpg)
 
+_Hwang et al., J. Phys. Chem. A 113, 4780 (2009)_
+
 ## 고리형 펩타이드 나노튜브의 세포막 내 구조와 기능
 
 이온채널은 세포막에 존재하는 막단백질의 한 종류로, 이온들의 세포막 통과에 관여하면서 신경과 근육의 자극, 감각신호 전달에 중요한 역할을 담당합니다. 미국 Scripps 연구소의 Ghadiri 교수 연구진이 합성한 고리형 펩타이드 나노튜브(cyclic peptide nanotube)는 이온채널과 같은 기능을 하는 합성 단백질로, 항생제나 이온센서로 사용될 수 있다고 알려져 있습니다. 고리형 펩타이드 나노튜브는 곁사슬(side chain)이 친수성인지 소수성인지에 따라 크게 두 종류로 나눌 수 있습니다.
