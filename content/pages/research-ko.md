@@ -6,7 +6,7 @@
 
 ![cyclic peptide nanotubes (CPNs)](/assets/images/cpn_combine03.png)
 
-_Hwang et al., J. Phys. Chem. B 110, 26448 (2006)._
+                                  _Hwang et al., J. Phys. Chem. B 110, 26448 (2006)._
 
 ## 단백질과 기능성 분자의 세포막 결합과 투과
 
