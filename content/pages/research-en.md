@@ -8,7 +8,7 @@ Using molecular dynamics (MD), Monte Carlo (MC) simulations and mean-field theor
 
 ![cyclic peptide nanotubes (CPNs)](/assets/images/cpn_combine02.png)
 
-_Hwang et al., J. Phys. Chem. B 110, 26448 (2006) and Hwang et al., J. Phys. Chem. A 113, 4780 (2009)_
+_Hwang et al., J. Phys. Chem. B 110, 26448 (2006)_
 
 ## Insertion and assembly of proteins into cell membranes
 
