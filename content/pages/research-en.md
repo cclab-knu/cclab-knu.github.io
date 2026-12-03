@@ -6,7 +6,7 @@ Cyclic peptide nanotubes, synthesized by Prof. Ghadiri's group at the Scripps Re
 
 Using molecular dynamics (MD), Monte Carlo (MC) simulations and mean-field theories, we study why these nanotubes selectively transport cations and how nanotube–membrane interactions affect ion transport.
 
-![cyclic peptide nanotubes (CPNs)](/assets/images/cpn_combine02.png)
+![cyclic peptide nanotubes (CPNs)](/assets/images/cpn_combine03.png)
 
 _Hwang et al., J. Phys. Chem. B 110, 26448 (2006)_
 
@@ -14,7 +14,7 @@ _Hwang et al., J. Phys. Chem. B 110, 26448 (2006)_
 
 We investigate how proteins such as antimicrobial peptides insert into and assemble within membranes. Because all-atom simulations of such large, slow processes are computationally expensive, we use coarse-grained (CG) MD simulations in which groups of atoms are represented as single beads.
 
-![coarse-grained nanotube insertion](/assets/images/cg_nanotube_insertion_small04.jpg)
+![coarse-grained nanotube insertion](/assets/images/cg_nanotube_insertion04.png)
 
 _Hwang et al., J. Phys. Chem. A 113, 4780 (2009)_
 
