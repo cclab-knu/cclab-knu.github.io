@@ -363,7 +363,8 @@ def page(path, title, active, body, extra_head="", script=""):
 
 # ---------------------------------------------------------------- News
 NEWS = load_posts("news")  # content/news/*.md
-
+NEWS_CUTOFF = "2024.01.01"                 # 이 날짜 이전 글은 숨김 (md의 date와 같은 형식)
+NEWS = [p for p in NEWS if p["date"] >= NEWS_CUTOFF]
 
 def news_items(items):
     return "\n".join(
