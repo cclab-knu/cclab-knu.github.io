@@ -1,7 +1,7 @@
 ---
 name: 황현석
 name_en: Hyonseok Hwang
-role: Professor
+role: 교수(Professor)
 email: hhwang@kangwon.ac.kr
 phone: ''
 photo: images/hhwang05.png
