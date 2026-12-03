@@ -14,6 +14,6 @@
 
 ![coarse-grained nanotube insertion](/assets/images/cg_nanotube_insertion04.png)     
 
-                              _Hwang et al., J. Phys. Chem. A 113, 4780 (2009)._
+                              _Hwang et al., J. Phys. Chem. A 113, 4780 (2009)._ 
 
 ##
