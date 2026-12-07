@@ -16,7 +16,7 @@
     icon: 'image',
     fields: [
       { name: 'src',   label: '이미지', widget: 'image' },
-      { name: 'width', label: '폭(px)', widget: 'number', valueType: 'int', default: 400 },
+      { name: 'width', label: '폭(px)', widget: 'number', value_type: 'int', default: 400 },
       { name: 'alt',   label: '설명',   widget: 'string', required: false },
     ],
     pattern: /!\[(?<alt>[^\]]*)\]\((?<src>[^)\s]+)\)\{width=(?<width>\d+%?)\}/,
