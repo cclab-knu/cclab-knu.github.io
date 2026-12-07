@@ -477,7 +477,7 @@ pi_card = f"""
   {pi_media}
   <div>
     <h3>{e(pi_name)} <span class="pi-en">{e(pi_meta.get("name_en", ""))}</span></h3>
-    <p class="role">{e(pi_meta.get("role", ""))}, 강원대학교 화학과{(" · " + pi_contact) if pi_contact else ""}</p>
+    <p class="role">{e(pi_meta.get("role", ""))}{(" · " + pi_contact) if pi_contact else ""}</p>
     <div class="pi-bio">{md_html(pi_body)}</div>
   </div>
 </div>
