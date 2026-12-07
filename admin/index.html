@@ -9,5 +9,22 @@
 <body>
   <!-- Sveltia CMS (Decap 호환). 같은 폴더의 config.yml 을 자동으로 읽어 동작합니다. -->
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  <script>
+  CMS.registerEditorComponent({
+    id: 'sized-image',
+    label: '이미지 (크기 지정)',
+    icon: 'image',
+    fields: [
+      { name: 'src',   label: '이미지', widget: 'image' },
+      { name: 'width', label: '폭(px)', widget: 'number', valueType: 'int', default: 400 },
+      { name: 'alt',   label: '설명',   widget: 'string', required: false },
+    ],
+    pattern: /!\[(?<alt>[^\]]*)\]\((?<src>[^)\s]+)\)\{width=(?<width>\d+%?)\}/,
+    fromBlock: (m) => ({ alt: m.groups.alt, src: m.groups.src, width: parseInt(m.groups.width) }),
+    toBlock: ({ src = '', width = '', alt = '' }) => `![${alt}](${src}){width=${width}}`,
+    toPreview: ({ src = '', width = '', alt = '' }) =>
+      `<img src="${src}" alt="${alt}" style="width:${width}px;max-width:100%">`,
+  });
+  </script>
 </body>
 </html>

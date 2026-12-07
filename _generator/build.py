@@ -73,6 +73,12 @@ def parse_yaml_fm(path):
         return (data if isinstance(data, dict) else {}), body.lstrip("\n").strip()
     return {}, raw.strip()
 
+def _img_sub(m):
+    alt, src, w = m.group(1), m.group(2), m.group(3)
+    unit = "" if (w or "").endswith("%") else "px"
+    style = f' style="width:{w}{unit};max-width:100%"' if w else ''
+    return f'<img src="{src}" alt="{alt}" class="post-img" loading="lazy"{style}>'
+
 
 def _inline(s):
     s = e(s)
@@ -84,7 +90,7 @@ def _inline(s):
     s = re.sub(r"(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", s)
     s = re.sub(r"(?<!\w)_(?!\s)(.+?)(?<!\s)_(?!\w)", r"<em>\1</em>", s)
     # 이미지 ![alt](src) — 링크보다 먼저 처리
-    s = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)", r'<img src="\2" alt="\1" class="post-img" loading="lazy">', s)
+    s = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)\)(?:\{width=(\d+%?)\})?", _img_sub, s)
     s = re.sub(r"\[([^\]]+)\]\(((?:https?://|assets/)[^\s)]+)\)",
                r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
     s = re.sub(r"(?<![\">=])(https?://[^\s<]+)",
